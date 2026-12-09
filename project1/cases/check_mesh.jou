@@ -1,0 +1,6 @@
+; Fluent TUI journal: read the generated mesh and check it
+/file/read-case "mesh/MESHFILE"
+/mesh/check
+/mesh/quality
+/mesh/size-info
+/exit yes

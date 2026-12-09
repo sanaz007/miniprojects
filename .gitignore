@@ -1,0 +1,27 @@
+# Generated meshes, solver files and results
+mesh/
+results/
+figures/
+logs/
+icepak/
+mapdl/
+*.msh
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.h5
+*.out
+*.log
+*.trn
+
+# Job scripts and notes stay out of this repo
+*.sbatch
+*.sh
+*.md
+!README.md
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.DS_Store
